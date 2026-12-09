@@ -1,0 +1,8 @@
+@eternl/big
+Copyright 2026 Tastenkunst GmbH (Germany).
+
+This library contains a TypeScript adaptation of big.js 7.0.1 by Michael
+Mclaughlin, including bigint-aware definitions and in-place arithmetic.
+Square-root fixes were adapted from MikeMcl/big.js pull request #229 by FanWu-ai.
+Upstream code and test vectors retain their MIT license and copyright notices;
+see THIRD_PARTY_NOTICES.md for the full license and attribution.
