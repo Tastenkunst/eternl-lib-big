@@ -1,8 +1,15 @@
 # @eternl/big
 
-## Unreleased
+## 0.65.1
 
 - Move to the standalone `Tastenkunst/eternl-lib-big` repository under Apache-2.0, retaining upstream MIT notices. Add independent build/test tooling and distribution metadata.
+
+### Patch Changes
+
+- Publish the library source in its own repository under Apache-2.0, preserving
+  upstream big.js MIT notices. Include standalone build and test configuration,
+  repository metadata, and the distribution NOTICE file. Arithmetic behavior and
+  the public API are unchanged.
 
 ## 0.65.0
 
