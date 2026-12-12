@@ -1,6 +1,6 @@
 {
   "name": "@eternl/big",
-  "version": "0.65.1",
+  "version": "0.67.0",
   "description": "TypeScript port of big.js with bigint-aware definitions and in-place arithmetic",
   "license": "Apache-2.0",
   "repository": {

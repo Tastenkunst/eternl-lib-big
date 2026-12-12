@@ -1,5 +1,11 @@
 # @eternl/big
 
+## 0.67.0
+
+### Minor Changes
+
+- 181e460: Align this package with the 0.67.0 release of the Eternl libraries.
+
 ## 0.65.1
 
 - Move to the standalone `Tastenkunst/eternl-lib-big` repository under Apache-2.0, retaining upstream MIT notices. Add independent build/test tooling and distribution metadata.
