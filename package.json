@@ -43,11 +43,11 @@
     "bench:bun": "bun ./scripts/bench-inplace.mjs"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@types/node": "26.6.6",
-    "tsdown": "0.23.1",
+    "@changesets/cli": "3.1.0",
+    "@types/node": "26.6.11",
+    "tsdown": "0.23.8",
     "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "publishConfig": {
     "access": "public"
