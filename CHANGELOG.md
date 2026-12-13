@@ -1,5 +1,11 @@
 # @eternl/big
 
+## 0.69.0
+
+### Minor Changes
+
+- d8b58d0: Align this package with the 0.69.0 release of the Eternl libraries.
+
 ## 0.68.0
 
 ### Minor Changes
