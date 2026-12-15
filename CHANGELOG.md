@@ -1,6 +1,12 @@
 # @eternl/big
 
-## Unreleased
+## 0.71.0
+
+### Minor Changes
+
+- Align this package with the 0.71.0 release of the Eternl libraries.
+
+### Patch Changes
 
 - Include the changelog in the npm archive so the package index works offline.
 
