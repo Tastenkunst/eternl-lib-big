@@ -1,31 +1,36 @@
 # @eternl/big
 
+## Unreleased
+
+- Include the changelog in the npm archive so the package index works offline.
+
 ## 0.70.0
 
 ### Minor Changes
 
-- 08e12a4: Align this package with the 0.70.0 release of the Eternl libraries.
+- Align this package with the 0.70.0 release of the Eternl libraries.
 
 ### Patch Changes
 
 - Update development tools to `@changesets/cli` 3.1.0, `@types/node` 26.6.11, `tsdown` 0.23.8 and `vitest` 5.1.2.
+
 ## 0.69.0
 
 ### Minor Changes
 
-- d8b58d0: Align this package with the 0.69.0 release of the Eternl libraries.
+- Align this package with the 0.69.0 release of the Eternl libraries.
 
 ## 0.68.0
 
 ### Minor Changes
 
-- e1eb3d4: Align this package with the 0.68.0 release of the Eternl libraries.
+- Align this package with the 0.68.0 release of the Eternl libraries.
 
 ## 0.67.0
 
 ### Minor Changes
 
-- 181e460: Align this package with the 0.67.0 release of the Eternl libraries.
+- Align this package with the 0.67.0 release of the Eternl libraries.
 
 ## 0.65.1
 

@@ -28,6 +28,7 @@
     "LICENSE",
     "NOTICE",
     "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md",
     "llms.txt"
   ],
   "scripts": {
